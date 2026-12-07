@@ -1,6 +1,6 @@
 # PhishShield+
 
-**Spam Message and Phishing Website Detection Using Machine Learning** — CpE Elective 1 final project.
+**Spam Message and Phishing Website Detection Using Machine Learning** 
 
 The dashboard uses two independent trained classifiers: an SMS spam classifier and a phishing URL classifier. The SMS Scanner classifies text and can note links without running the URL model. The Combined Scanner also analyzes recognized links. The models run on the Streamlit server without consulting external scanning services or visiting submitted URLs. If you use a hosted copy, your input is sent to that host.
 
